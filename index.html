@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More Recipes</title>
+    <link rel="shortcut icon" href="imgs/favicon-16x16.png" type="image/x-icon">
+    <link rel="shortcut icon" href="imgs/favicon-32x32.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        body{
+            background-color: #ff8c42;
+        }
+        .mealInfo{
+            background-color: #2ecc71
+;
+        }
+        .card img{
+            height: 300px;
+            object-fit: cover;
+            opacity: 0.9;
+            transition: all 0.2s ease-in;
+            overflow: hidden;
+        }
+        img:hover{
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="w-75 mx-auto d-flex py-4">
+            <input type="search" id="searchInput" placeholder="search Recipes..." class="form-control">
+            <button class="btn btn-warning" id="searchBtn">Show</button>
+        </div>
+        <label for="searchInput" class="text-center mb-4 fs-3 w-100">Just search About the recipe👆</label>
+       
+        <section>
+            <div class="container">
+                <div class="row g-3" id="mealsShow">
+               
+                </div>
+            </div>
+        </section>
+
+       
+        
+        <!-- Modal Body -->
+        <div
+            class="modal fade"
+            id="modalId"
+            tabindex="-1"
+            data-bs-backdrop="static"
+            data-bs-keyboard="false"
+            
+            role="dialog"
+            aria-labelledby="modalTitleId"
+            aria-hidden="true"
+        >
+            <div
+                class="modal-dialog modal-dialog-scrollable modal-dialog-centered modal-lg"
+                role="document"
+            >
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="modalTitleId">
+                            Recipe Title
+                        </h5>
+                        <button
+                            type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal"
+                            aria-label="Close"
+                        ></button>
+                    </div>
+                    <div class="modal-body" id="modalData">
+                        
+                    </div>
+                    <div class="modal-footer">
+                        <button
+                            type="button"
+                            class="btn btn-secondary"
+                            data-bs-dismiss="modal"
+                        >
+                            Close
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Optional: Place to the bottom of scripts -->
+        <script>
+            const myModal = new bootstrap.Modal(
+                document.getElementById("modalId"),
+                options,
+            );
+        </script>
+        
+    
+    </main>
+    
+
+
+
+    <script src="js/chall.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
